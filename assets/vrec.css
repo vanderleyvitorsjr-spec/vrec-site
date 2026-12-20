@@ -655,3 +655,11 @@ p{margin:0}
   .films:not(.films--grid) .film:nth-child(6){grid-column:6 / span 7;margin-top:0}
   .films:not(.films--grid) .film:nth-child(7){grid-column:3 / span 8;margin-top:40px}
 }
+
+/* Blog: cards e posts relacionados */
+.blog-grid{display:grid;gap:28px;margin-top:36px}
+.blog-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.blog-card__cat{display:block;margin-top:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.blog-card h3{margin:10px 0;font-size:26px;line-height:1.2}
+.blog-card p{opacity:.8}
+@media(min-width:820px){.blog-grid{grid-template-columns:repeat(3,1fr)}.blog-grid--2{grid-template-columns:1fr 1fr}}
